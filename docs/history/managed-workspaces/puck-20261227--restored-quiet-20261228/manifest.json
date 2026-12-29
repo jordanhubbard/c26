@@ -1,0 +1,103 @@
+{
+  "format": 1,
+  "purpose": "Exact recovery data for quiescent managed workspaces; no implementation integration claim",
+  "host": "puck",
+  "repository": "jordanhubbard/c26",
+  "bundle_sha256": "aa0a44e92c289049e0e9cf3c688c64661218742884a2b90505b3fec32513b2c7",
+  "contexts": [
+    {
+      "identity": "f17e5a1b630d",
+      "head": "26a428b01b7016e36be09bf3a592e3199c2dd501",
+      "index_sha256": "e7b51985c4f0cba44794fce06e6b49e75099e832d1463bebe895be8ce5864616",
+      "index_tree": "667992556eab31597a46155337d6aaefee524360",
+      "working_tree": "667992556eab31597a46155337d6aaefee524360",
+      "status_z": "",
+      "head_publicly_retained": true,
+      "index_public_commit": "26a428b01b7016e36be09bf3a592e3199c2dd501",
+      "working_public_commit": "26a428b01b7016e36be09bf3a592e3199c2dd501",
+      "files": [],
+      "deleted": [],
+      "local_refs": [
+        {
+          "ref": "refs/heads/mac/agent_bullwinkle/task_2853095a22684e74afaeeb50bc936664-lease_49ea6cd6683c49ee85",
+          "oid": "4ab0058f5f3786beb54ef24ccac77e4b1edbb232",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/mac/agent_bullwinkle/task_6b9526c2ce2b4fb59b55588239d17405-lease_74fe555a98c8424990",
+          "oid": "7137de949108f62b23cce31ff09628c31e0c6fce",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/f17e5a1b630d/local/ea32b9ae6f1cc148"
+        },
+        {
+          "ref": "refs/heads/mac/agent_bullwinkle/task_77c0b5a8ebf84c66ba2798963d25c317-lease_990869c4d60d4fdea5",
+          "oid": "4ab0058f5f3786beb54ef24ccac77e4b1edbb232",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/mac/agent_bullwinkle/task_78270238b5524f3ba6bd7dcdb6f2a0e6-lease_825b6490116d4c5186",
+          "oid": "57209456138141c6d296326d6ab0329c9d5c73b2",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/f17e5a1b630d/local/a92cafeafd5ee627"
+        },
+        {
+          "ref": "refs/heads/mac/agent_bullwinkle/task_86f8018b438447e1b3b2ff94ef1db8b2-lease_bc65d1455c4d4eee8d",
+          "oid": "4ab0058f5f3786beb54ef24ccac77e4b1edbb232",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/mac/agent_bullwinkle/task_a419f5e04b3541c6a5083f2c9baaf1f9-lease_223c479d4edf4df89a",
+          "oid": "3a6fb23e577f33304225e29628fbdd08963046e8",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/f17e5a1b630d/local/5349a0f99e218774"
+        },
+        {
+          "ref": "refs/heads/mac/agent_bullwinkle/task_aae4b36ef93b428082b1ecbf274db7d8-lease_30215661b9fd41b7a6",
+          "oid": "4ab0058f5f3786beb54ef24ccac77e4b1edbb232",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/mac/agent_bullwinkle/task_ab3be3c2c12a43c89ea94b362480b2b7-lease_6748143b185542a88a",
+          "oid": "4ab0058f5f3786beb54ef24ccac77e4b1edbb232",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/mac/agent_bullwinkle/task_b2489e13d57942da83d6e16fbf592949-lease_2538efb00e4a486089",
+          "oid": "d6b5885193786f62531e22cdef1f8f9b7a0fa2ea",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/f17e5a1b630d/local/1cf4bb6ab14df29e"
+        },
+        {
+          "ref": "refs/heads/mac/agent_bullwinkle/task_ba6f2b0030e54e61a84a206b1e332718-lease_88b4a03d802d43dba0",
+          "oid": "71716942e654088b1009050b90e66c29d4a27e8f",
+          "publicly_retained": true
+        },
+        {
+          "ref": "refs/heads/mac/agent_bullwinkle/task_e1c431b4d7bc47cfb79bd0abd232112f-lease_b111e311b7f445628f",
+          "oid": "c1bf2a06fe93164815513c0e4eced1fe37e0e101",
+          "publicly_retained": false,
+          "recovery_ref": "refs/recovery/puck/f17e5a1b630d/local/7fddc9a421b5e66e"
+        },
+        {
+          "ref": "refs/heads/main",
+          "oid": "26a428b01b7016e36be09bf3a592e3199c2dd501",
+          "publicly_retained": true
+        }
+      ]
+    }
+  ],
+  "new_refs": [
+    "refs/recovery/puck/f17e5a1b630d/local/ea32b9ae6f1cc148",
+    "refs/recovery/puck/f17e5a1b630d/local/a92cafeafd5ee627",
+    "refs/recovery/puck/f17e5a1b630d/local/5349a0f99e218774",
+    "refs/recovery/puck/f17e5a1b630d/local/1cf4bb6ab14df29e",
+    "refs/recovery/puck/f17e5a1b630d/local/7fddc9a421b5e66e"
+  ],
+  "bundle_parts": [
+    {
+      "name": "recovered.bundle",
+      "bytes": 10687,
+      "sha256": "aa0a44e92c289049e0e9cf3c688c64661218742884a2b90505b3fec32513b2c7"
+    }
+  ]
+}
